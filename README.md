@@ -1,30 +1,41 @@
-# Artificial Intelligence Lab Archive
+# Artificial Intelligence Labs
 
-A student archive of university Artificial Intelligence lab material, submitted work, and study notes. Collection and verification are in progress; this repository is kept private.
+Original university lab material and existing student work from **semester 6, Spring 2026**, FAST-NUCES Karachi. Course: **AI-2002 / AL-2002, BCS-6A**.
 
-## Confirmed course
+The files are included in this repository so they can be read without access to the original course platform. The repository remains **private**.
 
-- Course: Artificial Intelligence Lab (AI-2002), BCS-6A
-- Term: Spring 2026; semester 6
-- Instructor shown in the course stream: Abdullah Shaikh
-- Source: [Google Classroom]([private link removed] (university account access required)
-- Access verified through the existing signed-in Chrome tab. Full course collection and submission verification are pending.
+## Labs
 
-## Collection workflow
+| Lab | Topic | Material |
+| --- | --- | --- |
+| [01](labs/01-python/) | Python | Manual / tasks, Submitted notebook |
+| [02](labs/02-oop/) | OOP in Python | Manual / tasks, Submitted notebook |
+| [03](labs/03-intelligent-agents/) | Intelligent agents | Manual / tasks, Submitted notebook |
+| [04](labs/04-uninformed-search/) | Uninformed search | Manual / tasks, Submitted notebook |
+| [05](labs/05-informed-search/) | Informed search | Manual / tasks |
+| [06](labs/06-local-search/) | Local search | Manual / tasks, Submitted notebook |
+| [07](labs/07-csp/) | Constraint satisfaction | Manual / tasks, Existing practice |
+| [08](labs/08-adversarial-search/) | Adversarial search | Manual / tasks, Submitted notebook, Existing practice |
+| [09](labs/09-probabilistic-models/) | Bayesian networks and Markov models | Manual / tasks |
+| [10](labs/10-supervised-learning/) | Supervised learning | Manual / tasks, Submitted notebook |
+| [11](labs/11-unsupervised-learning/) | Unsupervised learning | Manual / tasks |
 
-1. Confirm the course, semester, and instructor using its Google Classroom.
-2. Index course announcements, lab tasks, attachments, and my submissions. Record source links and relevant corrections without copying unrelated conversations or student information.
-3. Match local files against that index. Compare hashes for exact duplicates; retain distinct drafts and submitted versions with their provenance.
-4. Organize confirmed material by original lab number and topic, with separate task material, my submissions, and study notes. Keep exam practice and the course project separate.
-5. Add a course index with learning goals, setup instructions, and clearly marked missing material. Preserve original submissions; label later fixes separately.
-6. Commit and push each meaningful completed step, checking that the remote remains private.
+## Other material
 
-## Efficient discovery
+- [Course outline](course/outline.pdf)
+- [Midterm material](exams/midterm/)
+- [Final practice](exams/final/)
+- [Course project](project/)
+- [File inventory and original filenames](FILE-INDEX.md)
+- [Attribution](ATTRIBUTION.md)
 
-- Search filenames and metadata before reading contents; exclude dependencies, caches, and generated build files.
-- Keep the machine-wide candidate inventory outside this repository. File names are evidence of a possible match, not proof of course membership.
-- Extract notebook source and Markdown without loading embedded images or large outputs into conversation context.
-- Read relevant document sections once and maintain a compact source index. Reinspect changed or unresolved items as needed.
-- Use Classroom to establish lab order, instructor corrections, and submission context. Google Drive attachments alone do not establish the complete Classroom record.
+## File conventions
 
-Instructor-authored resources and my own work will be attributed separately. Any later public release needs a review of redistribution permissions and personal information.
+- `materials/`: original manuals, PDFs, task sheets and instructor examples.
+- `submissions/`: recovered submitted notebooks.
+- `practice/`: files that already existed locally, kept separate from submissions.
+- `project/source/`: a snapshot of the existing course project, with its original README and license.
+
+Original content and stored notebook outputs have been retained. Different local/submitted versions are kept separately. There are no newly authored lab tasks, solutions or teaching notes.
+
+The archive contains 84 preserved files, including 28 notebooks. Source filenames and SHA-256 hashes are recorded in [archive-manifest.json](archive-manifest.json). This is an archive of available material, not a claim that every historical submission or required dataset was recovered.

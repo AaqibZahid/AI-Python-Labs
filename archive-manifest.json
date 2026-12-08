@@ -1,0 +1,645 @@
+{
+  "course": "Artificial Intelligence Lab, semester 6, Spring 2026",
+  "files": [
+    {
+      "path": "course/outline.pdf",
+      "original_filename": "AI Lab Sp 2026 Outline.pdf",
+      "kind": "outline",
+      "sha256": "028ebc12fdfa1c6d7da4de5aab7d023ec9ac8ef21ce36c7d84d5e1c063d37af7",
+      "bytes": 270983
+    },
+    {
+      "path": "labs/01-python/materials/manual.docx",
+      "original_filename": "Lab 01 Intro to Python.docx",
+      "kind": "instructor-material",
+      "sha256": "0c0967fced9a1190bffff4c9c98c9740ac9ed64212419f0006321fda26ef60ab",
+      "bytes": 1556235
+    },
+    {
+      "path": "labs/01-python/materials/tasks.pdf",
+      "original_filename": "Lab 01 - In Lab Tasks - AI.pdf",
+      "kind": "instructor-material",
+      "sha256": "9b73e08274e20ac55656d463521da326733b96ceeea052ca68b338a4689cf148",
+      "bytes": 460805
+    },
+    {
+      "path": "labs/02-oop/materials/manual.docx",
+      "original_filename": "Lab 02 OOP in Python.docx",
+      "kind": "instructor-material",
+      "sha256": "39ed815e108d97a46165cc0776c185000418506eecd0133c394fdd2674a4ca25",
+      "bytes": 237060
+    },
+    {
+      "path": "labs/02-oop/materials/tasks.pdf",
+      "original_filename": "Lab 02 - In Lab Tasks - AI.pdf",
+      "kind": "instructor-material",
+      "sha256": "66c8c399817e9659120e9ae293533030db3a3cf6058945f67a77ffe53743ac31",
+      "bytes": 292363
+    },
+    {
+      "path": "labs/03-intelligent-agents/materials/manual.pdf",
+      "original_filename": "Lab3 AI.pdf",
+      "kind": "instructor-material",
+      "sha256": "437e843d2ce18347840dd54830c71645aa64e80c09e0fe6623c198855bec74a4",
+      "bytes": 758835
+    },
+    {
+      "path": "labs/03-intelligent-agents/materials/tasks.pdf",
+      "original_filename": "AI LAB 03 - TASKS.pdf",
+      "kind": "instructor-material",
+      "sha256": "abf21e02e268bba550a9e3265d27fad629793ce14ebda40077229b388db39bc9",
+      "bytes": 243508
+    },
+    {
+      "path": "labs/04-uninformed-search/materials/manual.pdf",
+      "original_filename": "AI Lab 04 - Manual.pdf",
+      "kind": "instructor-material",
+      "sha256": "817b505e6dc1579935b369cdc48c26ece8119b929644f04bb2ed47d8c45a6b8a",
+      "bytes": 467413
+    },
+    {
+      "path": "labs/04-uninformed-search/materials/tasks.pdf",
+      "original_filename": "AI Lab 04 - Tasks.pdf",
+      "kind": "instructor-material",
+      "sha256": "d81af1993f4d6752d2739f283f268d4d9db72d88dab9e7ba0ceefe5e5f2aeb7c",
+      "bytes": 213788
+    },
+    {
+      "path": "labs/05-informed-search/materials/manual.pdf",
+      "original_filename": "Lab 05 Informed Search.pdf",
+      "kind": "instructor-material",
+      "sha256": "b46341039b0d037b9f6362fd572f4c71b33ec7a248a0a2ff4453dcf7238b53a4",
+      "bytes": 680000
+    },
+    {
+      "path": "labs/06-local-search/materials/manual.pdf",
+      "original_filename": "Lab 06 Local Search.pdf",
+      "kind": "instructor-material",
+      "sha256": "01ddcd7207747c987a9ba2a2dc060387d669eb08f2e58d14ee58b4a7c138ba4b",
+      "bytes": 653477
+    },
+    {
+      "path": "labs/06-local-search/materials/tasks.pdf",
+      "original_filename": "AI Lab 06 - Tasks.pdf",
+      "kind": "instructor-material",
+      "sha256": "069470f66765245bfa3a6af2f70735751fb78e5566c39cc6ddd6cbc8002c7fda",
+      "bytes": 253474
+    },
+    {
+      "path": "labs/06-local-search/materials/instructor-ga-demo.ipynb",
+      "original_filename": "GA_CODE.ipynb",
+      "kind": "instructor-code",
+      "sha256": "c0d67189be0e7fa8067aeac38d37586ba263375fbf916a030e33fc0b8b8c12c8",
+      "bytes": 13246
+    },
+    {
+      "path": "labs/07-csp/materials/manual.pdf",
+      "original_filename": "AI Lab 07 - Manual.pdf",
+      "kind": "instructor-material",
+      "sha256": "6eddc3b914f241ec4038aa73502f83275081353a7340e9bb8ee05ec675b37cda",
+      "bytes": 987528
+    },
+    {
+      "path": "labs/07-csp/materials/tasks.pdf",
+      "original_filename": "AI Lab 07 - Tasks.pdf",
+      "kind": "instructor-material",
+      "sha256": "5fc0cd844c9a6348e6400ff48032fc249af80e6f0c99b90f5f0dcbf5a6535ed9",
+      "bytes": 423455
+    },
+    {
+      "path": "labs/08-adversarial-search/materials/manual.docx",
+      "original_filename": "AI Lab Manual 08.docx",
+      "kind": "instructor-material",
+      "sha256": "f93bbbf5bd632fa578bf3806e936d9431fc2b2fc6b16d71da185aea73f01ebcf",
+      "bytes": 1432806
+    },
+    {
+      "path": "labs/09-probabilistic-models/materials/manual.pdf",
+      "original_filename": "Lab 09 Bayesian Network & Markov Model (1).pdf",
+      "kind": "instructor-material",
+      "sha256": "62a124070522ba090d2e9aa8f39b300516d872852d8b22600c03195143195044",
+      "bytes": 648237
+    },
+    {
+      "path": "labs/09-probabilistic-models/materials/instructor-bayesian-demo.ipynb",
+      "original_filename": "BN_Problem.ipynb",
+      "kind": "instructor-code",
+      "sha256": "2d9919675fd030bc77b96c1538443e68d1d843b3ed88e9585cb671baf64f4aca",
+      "bytes": 11351
+    },
+    {
+      "path": "labs/10-supervised-learning/materials/manual.docx",
+      "original_filename": "Lab 10 Supervised Learning (Part A).docx",
+      "kind": "instructor-material",
+      "sha256": "c7985c4b48dd7aecf98cff3eee2f3e66b72d93b8f4d369546cdd68c6599367d9",
+      "bytes": 294205
+    },
+    {
+      "path": "labs/10-supervised-learning/materials/class-task.png",
+      "original_filename": "Class Task.png",
+      "kind": "instructor-material",
+      "sha256": "30dd50d061986d1151ef6a246d11fa285a6c921c7f32f6a34fb1615f39cf4e34",
+      "bytes": 64369
+    },
+    {
+      "path": "labs/11-unsupervised-learning/materials/manual-originally-named-12.docx",
+      "original_filename": "AI Lab Manual 12.docx",
+      "kind": "instructor-material",
+      "sha256": "6598fc6dab9d2da4688deb834c068fdad3a9b194d9e4993431dfa49cffc050ca",
+      "bytes": 508562
+    },
+    {
+      "path": "exams/midterm/instructor-practice.pdf",
+      "original_filename": "Practice Questions for Mid Term Lab Exam of AI.pdf",
+      "kind": "instructor-practice",
+      "sha256": "68074092442795b4dff5d36c85a5dd1fd5d0d9329641750c537367c2f5f3fb3e",
+      "bytes": 136540
+    },
+    {
+      "path": "exams/final/materials/ml-practice-tasks.pdf",
+      "original_filename": "ML tasks.pdf",
+      "kind": "instructor-practice",
+      "sha256": "2b97c1159bd857e115cc681abc30aaa0782ea01ed83331a46eee4563a3972101",
+      "bytes": 250212
+    },
+    {
+      "path": "exams/final/materials/ml-scope.pdf",
+      "original_filename": "ML.pdf",
+      "kind": "instructor-material",
+      "sha256": "0b47cdc73e2b00c9a75affad2d43d8ca8bd29363e3b3b5470cd86db3bd059ce9",
+      "bytes": 246274
+    },
+    {
+      "path": "project/materials/proposal-template.pdf",
+      "original_filename": "AI_Project_Proposal.pdf",
+      "kind": "instructor-material",
+      "sha256": "64d69ccefe7907a2a1263572a34476b43673f21d95063c9f602355a12a42b620",
+      "bytes": 58504
+    },
+    {
+      "path": "labs/01-python/submissions/submitted.ipynb",
+      "original_filename": "lab 01 - STUDENT_ID - AI lab.ipynb",
+      "kind": "student-submission",
+      "sha256": "b9bb2f6ee922865de0e0a831a84cebf8091d3d1245b2e29f0bcde502b7890d6d",
+      "bytes": 12543
+    },
+    {
+      "path": "labs/02-oop/submissions/submitted.ipynb",
+      "original_filename": "Lab_02_Student_STUDENT_ID.ipynb",
+      "kind": "student-submission",
+      "sha256": "7a5a620b1f487ffa41948a57cd49941c6cef654177bc79ee6f7f5b79f644f6d8",
+      "bytes": 13578
+    },
+    {
+      "path": "labs/03-intelligent-agents/submissions/submitted.ipynb",
+      "original_filename": "Lab_03_Student_STUDENT_ID.ipynb",
+      "kind": "student-submission",
+      "sha256": "d65b4464f0740a0739e1c403e9edc8f142df7188ac72895fac4e2926b24bbbcf",
+      "bytes": 5785
+    },
+    {
+      "path": "labs/04-uninformed-search/submissions/submitted.ipynb",
+      "original_filename": "Lab 04 - Student - STUDENT_ID.ipynb",
+      "kind": "student-submission",
+      "sha256": "6c161caf1ba2c6247057c2956b44f46cc26154d05cb6c251150d999a251ecdda",
+      "bytes": 9811
+    },
+    {
+      "path": "labs/06-local-search/submissions/submitted.ipynb",
+      "original_filename": "lab-06-genetic-algo-solution.ipynb",
+      "kind": "student-submission",
+      "sha256": "bd3f89c914face90ae49a06188ebda95b7e774359ba0887cf6f14b1052a1e326",
+      "bytes": 19390
+    },
+    {
+      "path": "labs/08-adversarial-search/submissions/submitted.ipynb",
+      "original_filename": "lab-8-tasks.ipynb",
+      "kind": "student-submission",
+      "sha256": "f0a582f79bdcb5a2ad60567d09f36e57249820287986449491743942f553c6db",
+      "bytes": 13440
+    },
+    {
+      "path": "labs/10-supervised-learning/submissions/submitted.ipynb",
+      "original_filename": "lab-10-class-task.ipynb",
+      "kind": "student-submission",
+      "sha256": "95ea1db8b656d1c852d8b84418fd00abbaef03db6a809a26deae369bb6635d45",
+      "bytes": 202858
+    },
+    {
+      "path": "labs/08-adversarial-search/practice/lab-8-tasks-local.ipynb",
+      "original_filename": "lab-8-tasks.ipynb",
+      "original_workspace_path": "lab 8/lab-8-tasks.ipynb",
+      "kind": "local-practice",
+      "bytes": 13356,
+      "sha256": "76cfe51a832fc4dd8c7686ad017eff8c1a0f7d2c23f99e45091aa77bddf5c48a"
+    },
+    {
+      "path": "exams/final/practice/section-h-paper-local.ipynb",
+      "original_filename": "paper-sec-H.ipynb",
+      "original_workspace_path": "paper-sec-H.ipynb",
+      "kind": "local-practice",
+      "bytes": 11035,
+      "sha256": "23143317eb7b0a80f3740f969c8354db5b6ca7e6f3042ad6e7e88690cb68b012"
+    },
+    {
+      "path": "exams/final/practice/section-h-paper-practice.ipynb",
+      "original_filename": "paper-Sec-H.ipynb",
+      "original_workspace_path": "final practice/paper-Sec-H.ipynb",
+      "kind": "local-practice",
+      "bytes": 8282,
+      "sha256": "68137ed7112969b037653b0e8df9c76ee86678fb8bbb76f7effa3f840460f111"
+    },
+    {
+      "path": "exams/final/practice/bayesian-network.ipynb",
+      "original_filename": "BN.ipynb",
+      "original_workspace_path": "final practice/BN.ipynb",
+      "kind": "local-practice",
+      "bytes": 9213,
+      "sha256": "3fc88e31db0f84dac065e32c1c136c1bacef7ebff599a35cd9b0775ec2faf730"
+    },
+    {
+      "path": "labs/07-csp/practice/draft.ipynb",
+      "original_filename": "draft.ipynb",
+      "original_workspace_path": "final practice/csp/draft.ipynb",
+      "kind": "local-practice",
+      "bytes": 7868,
+      "sha256": "b467781d3877f8648778ac44f63c9adeceffa6e62d100330fbf6bfe7bab85da1"
+    },
+    {
+      "path": "labs/07-csp/practice/lab-07-demo-codes.ipynb",
+      "original_filename": "lab-07-demo-codes.ipynb",
+      "original_workspace_path": "final practice/csp/lab-07-demo-codes.ipynb",
+      "kind": "local-practice",
+      "bytes": 18571,
+      "sha256": "dec73d9fcac1d94e4e54a69c14a1225824a9eda48b305a217c35502b8f2565c6"
+    },
+    {
+      "path": "labs/07-csp/practice/lab-07-tasks.ipynb",
+      "original_filename": "lab-07-tasks.ipynb",
+      "original_workspace_path": "final practice/csp/lab-07-tasks.ipynb",
+      "kind": "local-practice",
+      "bytes": 3607,
+      "sha256": "c433144ffdb370c6c0d12b109789b5a32597d6904bc094192538dfc955aef117"
+    },
+    {
+      "path": "labs/07-csp/practice/practice-problem.ipynb",
+      "original_filename": "practice-problem.ipynb",
+      "original_workspace_path": "final practice/csp/practice-problem.ipynb",
+      "kind": "local-practice",
+      "bytes": 16471,
+      "sha256": "703d2fc4d5e89bd901fe887b0f4e9ea80b7bb891fa22396a2243aaae71ae1a10"
+    },
+    {
+      "path": "labs/08-adversarial-search/practice/study-guide.ipynb",
+      "original_filename": "demo.ipynb",
+      "original_workspace_path": "final practice/minimax-alphabeta-pruning/demo.ipynb",
+      "kind": "local-practice",
+      "bytes": 21574,
+      "sha256": "6f4e1824d38aa18f439cc2b3913a0e12e6be43a32612a31650f69a52dd39745f"
+    },
+    {
+      "path": "exams/final/practice/machine-learning/guide.ipynb",
+      "original_filename": "guide.ipynb",
+      "original_workspace_path": "final practice/ML/guide.ipynb",
+      "kind": "local-practice",
+      "bytes": 302047,
+      "sha256": "2cdc7692b3b6b0afa44729a21ad93566446759b7b6e50aaf7adbc6e0a44d315b"
+    },
+    {
+      "path": "exams/final/practice/machine-learning/kmeans-tasks.ipynb",
+      "original_filename": "kmeans-tasks.ipynb",
+      "original_workspace_path": "final practice/ML/kmeans-tasks.ipynb",
+      "kind": "local-practice",
+      "bytes": 202079,
+      "sha256": "6ba7226011638c88d61da82f7133fcad93f0cd40b42476ca62b0c16a758b6586"
+    },
+    {
+      "path": "exams/final/practice/machine-learning/Mall_Customers.csv",
+      "original_filename": "Mall_Customers.csv",
+      "original_workspace_path": "final practice/ML/Mall_Customers.csv",
+      "kind": "local-practice",
+      "bytes": 4286,
+      "sha256": "293887b3a8de822afa42629d01c2679006adcc8269890b19eba1ff8ab4a49075"
+    },
+    {
+      "path": "exams/final/practice/machine-learning/practice-task-2.ipynb",
+      "original_filename": "practice-task-2.ipynb",
+      "original_workspace_path": "final practice/ML/practice-task-2.ipynb",
+      "kind": "local-practice",
+      "bytes": 318696,
+      "sha256": "b82c06e51bb56a99e5d4ab25db722132c496fca9a3a3fa170193cba7bd242a8a"
+    },
+    {
+      "path": "exams/final/practice/machine-learning/practice-task-3.ipynb",
+      "original_filename": "practice-task-3.ipynb",
+      "original_workspace_path": "final practice/ML/practice-task-3.ipynb",
+      "kind": "local-practice",
+      "bytes": 138160,
+      "sha256": "95418cf971aeda454a881aac5dde4a58cb4b58093461bff321b76d6cd8aa1829"
+    },
+    {
+      "path": "exams/final/practice/machine-learning/practice-task1.ipynb",
+      "original_filename": "practice-task1.ipynb",
+      "original_workspace_path": "final practice/ML/practice-task1.ipynb",
+      "kind": "local-practice",
+      "bytes": 646778,
+      "sha256": "264bdc55855b5f1fb0faf374f0ad876afa76f3db4d3776a9340163deb3a0094d"
+    },
+    {
+      "path": "project/source/.gitignore",
+      "original_filename": ".gitignore",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 893,
+      "sha256": "b87b62ec4611f04bb8bf52ede02b099a012687f7b7070ffe8eada55e638a840b"
+    },
+    {
+      "path": "project/source/LICENSE",
+      "original_filename": "LICENSE",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "project/source/README.md",
+      "original_filename": "README.md",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 7636,
+      "sha256": "398b2cd24b3c697944154a7bb5188277bb67f0d84b981b312e76fc8e5a23361b"
+    },
+    {
+      "path": "project/source/app.py",
+      "original_filename": "app.py",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 43973,
+      "sha256": "b22d30dd56fec9b267e4c769ff6d1b76d515c26aefd6f48bedfb5311ca58cac5"
+    },
+    {
+      "path": "project/source/download_assets.py",
+      "original_filename": "download_assets.py",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 4333,
+      "sha256": "b0ed58c5d6e0eb7e083f3c54cbc8d22335601f2c2f3f530df44996cdec3e992f"
+    },
+    {
+      "path": "project/source/models/feature_importance.json",
+      "original_filename": "feature_importance.json",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 353,
+      "sha256": "3d721f0519bc4fad43033576c7d903cfc06803d876e2b00a81bd16661e9977a3"
+    },
+    {
+      "path": "project/source/models/linucb_params.json",
+      "original_filename": "linucb_params.json",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 2584,
+      "sha256": "8fbb4a660c2734ec9b96b9195366a7535611498cbf318fadf43f5ddef9891165"
+    },
+    {
+      "path": "project/source/models/rf_metrics.json",
+      "original_filename": "rf_metrics.json",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 171,
+      "sha256": "91cb39d7f42459333c2a9c6351ab080abb639edd59893099fc34c0031ab7146f"
+    },
+    {
+      "path": "project/source/models/scaler.pkl",
+      "original_filename": "scaler.pkl",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 1079,
+      "sha256": "5c0b2b3354ab405e72a43a1fdec5ac5c84df4d28c2b4577282f7a2ddae65f5cf"
+    },
+    {
+      "path": "project/source/models/scaler_context.pkl",
+      "original_filename": "scaler_context.pkl",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 1007,
+      "sha256": "fa588ee698f47649eb1260df7d21dc50a932909ae4a03d6c7c2677e2e3e79548"
+    },
+    {
+      "path": "project/source/notebooks/01_EDA_and_Preprocessing.ipynb",
+      "original_filename": "01_EDA_and_Preprocessing.ipynb",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 198131,
+      "sha256": "35d784f1304d59a19e76ca9de9b02eabc7038437e48073f233e4b23c0d9afcd1"
+    },
+    {
+      "path": "project/source/notebooks/02_Clustering_KMeans.ipynb",
+      "original_filename": "02_Clustering_KMeans.ipynb",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 394706,
+      "sha256": "5d80d47886dbf3c0945473c57efbae50ed74e00e77cce58c92d5b6bc18a119dd"
+    },
+    {
+      "path": "project/source/notebooks/03_RandomForest_PurchasePrediction.ipynb",
+      "original_filename": "03_RandomForest_PurchasePrediction.ipynb",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 110290,
+      "sha256": "0c451b6ef0bfa2b16dd322931085f262ebc1fa0bbda49d88f8264c5fdd9c3c18"
+    },
+    {
+      "path": "project/source/notebooks/04_ContextualBandit_Orchestration.ipynb",
+      "original_filename": "04_ContextualBandit_Orchestration.ipynb",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 99922,
+      "sha256": "1c7ad1a233169f8b464f9d18bf341b90acc8af0b04cca6884ba12733b80dee08"
+    },
+    {
+      "path": "project/source/notebooks/05_Testing_Values.ipynb",
+      "original_filename": "05_Testing_Values.ipynb",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 12211,
+      "sha256": "8d9da43418ad8b2e27be495a589ce5a17eadff562a94959a1b120ea21613589c"
+    },
+    {
+      "path": "project/source/outputs/astar_test_examples.csv",
+      "original_filename": "astar_test_examples.csv",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 164,
+      "sha256": "299b03fd615277b144cc727b863d5ac8181462580c9f0441f9f63e623797d987"
+    },
+    {
+      "path": "project/source/outputs/bandit_existing_sessions.csv",
+      "original_filename": "bandit_existing_sessions.csv",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 72,
+      "sha256": "1957124811a476828dd1d80d34a9af657121b49b52e3330e2763425cf4381ab2"
+    },
+    {
+      "path": "project/source/outputs/bandit_new_sessions.csv",
+      "original_filename": "bandit_new_sessions.csv",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 512,
+      "sha256": "771dec98d650137729ed86e70d4c2f8e3ba109b1be00789e5e38609253ee23d1"
+    },
+    {
+      "path": "project/source/outputs/example_bandit_inputs.csv",
+      "original_filename": "example_bandit_inputs.csv",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 78,
+      "sha256": "3da0cb73a01763123995231272ea08767d006d97c33d0a3819e8b1d331c36d99"
+    },
+    {
+      "path": "project/source/outputs/figures/bandit_arm_performance.png",
+      "original_filename": "bandit_arm_performance.png",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 61815,
+      "sha256": "7bdd707a5e95248cfa16f639091aa05f75ea4d62f03d2d4f07917d8e1f8f7e48"
+    },
+    {
+      "path": "project/source/outputs/figures/bandit_cumulative_regret_final.png",
+      "original_filename": "bandit_cumulative_regret_final.png",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 32995,
+      "sha256": "e87e0526caeb271f0237373b68a8b8c2074867f07d8444d2fa8fa5de7bfd47cb"
+    },
+    {
+      "path": "project/source/outputs/figures/cluster_profiles.png",
+      "original_filename": "cluster_profiles.png",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 55509,
+      "sha256": "2d5dfbbf3440324c06f988b4f9734afc9404f2a91b8b042eb8f8b41b1debf0a4"
+    },
+    {
+      "path": "project/source/outputs/figures/confusion_matrix.png",
+      "original_filename": "confusion_matrix.png",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 37744,
+      "sha256": "1e6d254c8d48265cd7bccebe1d5dce83a94d1eb057d74420a50250ce6b9c1173"
+    },
+    {
+      "path": "project/source/outputs/figures/kmeans_elbow_silhouette.png",
+      "original_filename": "kmeans_elbow_silhouette.png",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 98504,
+      "sha256": "4832af384ff92bfbb0224db983d8decf42a141892f6889dbbff2d07b5905ddb8"
+    },
+    {
+      "path": "project/source/outputs/figures/kmeans_pca_clusters.png",
+      "original_filename": "kmeans_pca_clusters.png",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 174182,
+      "sha256": "10d04ea6b55c66cd233b380cf2f4e0083cc32cb676975e3cfe118ffb59a460c1"
+    },
+    {
+      "path": "project/source/outputs/figures/rf_feature_importance.png",
+      "original_filename": "rf_feature_importance.png",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 42754,
+      "sha256": "addbf96a95074abc02bb20eb25aa6d6076daaac60f4e71403d79f8b6dca8850a"
+    },
+    {
+      "path": "project/source/outputs/figures/roc_curve.png",
+      "original_filename": "roc_curve.png",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 46690,
+      "sha256": "992d89ae621a9eab1c5d191b5015a6cb8f05da204e4ac4e8bca73fa407ba9e78"
+    },
+    {
+      "path": "project/source/outputs/prediction_test_examples.csv",
+      "original_filename": "prediction_test_examples.csv",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 244,
+      "sha256": "70e04b82f8398e976aba176de56167bdf4f5ac929172615affe865ea33b52662"
+    },
+    {
+      "path": "project/source/requirements.txt",
+      "original_filename": "requirements.txt",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 92,
+      "sha256": "3548ef8a13fedeee3527326c3310f2b29d72fb66f358af4ec3c008b62ed87165"
+    },
+    {
+      "path": "project/source/src/__init__.py",
+      "original_filename": "__init__.py",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "project/source/src/astar_product.py",
+      "original_filename": "astar_product.py",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 2203,
+      "sha256": "1698b2d2ef23a7458262c94fa22fe364ed3f1d440eb0611d9d344019433129b0"
+    },
+    {
+      "path": "project/source/src/clustering.py",
+      "original_filename": "clustering.py",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 691,
+      "sha256": "91eb88948ddcf6804c07ca98de643c5bdadb0d2cf878d8628d41538ad1f62e02"
+    },
+    {
+      "path": "project/source/src/contextual_bandit.py",
+      "original_filename": "contextual_bandit.py",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 1329,
+      "sha256": "14b404b1f9594d2936b58f259ec64e041a401eb4cd48d8ca0bad1938a69ee7a7"
+    },
+    {
+      "path": "project/source/src/knn_recommender.py",
+      "original_filename": "knn_recommender.py",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 806,
+      "sha256": "b1dc8293334116a6e44dd21d997d2d75b3178b8ce865b36d30268de713826180"
+    },
+    {
+      "path": "project/source/src/preprocess.py",
+      "original_filename": "preprocess.py",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 526,
+      "sha256": "e79245b4bc9111416807b701c42cdfddb55e89a7b71b58c708092e776b025d2c"
+    },
+    {
+      "path": "project/source/src/product_graph.py",
+      "original_filename": "product_graph.py",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 774,
+      "sha256": "4da1a579f0565763c9c0f6ce629a73197e3bf5971113587bb7e193aec618e106"
+    },
+    {
+      "path": "project/source/src/rf_predictor.py",
+      "original_filename": "rf_predictor.py",
+      "kind": "course-project-snapshot",
+      "source_commit": "a353104",
+      "bytes": 1111,
+      "sha256": "f76b60d7c0aec37118034fb677a4729a983b4550440901604e0c8bf37123f4e8"
+    }
+  ]
+}
