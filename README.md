@@ -1,8 +1,4 @@
-# Artificial Intelligence Labs
-
-Original university lab material and existing student work from **semester 6, Spring 2026**, FAST-NUCES Karachi. Course: **AI-2002 / AL-2002, BCS-6A**.
-
-The files are included in this repository so they can be read without access to the original course platform. The repository remains **private**.
+Artificial Intelligence Lab (**AI-2002 / AL-2002**) · **Semester 6, Spring 2026** · FAST-NUCES Karachi · BCS-6A.
 
 ## Labs
 
@@ -28,6 +24,28 @@ The files are included in this repository so they can be read without access to 
 - [Course project](project/)
 - [File inventory and original filenames](FILE-INDEX.md)
 - [Attribution](ATTRIBUTION.md)
+
+## Missing material
+
+The following material is not currently included:
+
+- Submitted notebooks for Labs 05, 07, 09 and 11. Available manuals and local practice are listed above.
+- `Social_Network_Ads.csv`, used by the Lab 10 notebook.
+- Verified original midterm/final exam papers and exam submissions. The existing paper-named notebooks are local practice.
+- A completed project proposal, final report or evaluation video. The proposal template and project source are included.
+- A verified corrected version of the Lab 03 submission; the available notebook is retained.
+
+If you have any of these files, or other relevant material from this AI lab course, contributions are welcome.
+
+## Contributing
+
+**You can open a pull request directly; an issue is not required.** Open an [issue](https://github.com/AaqibZahid/AI-Python-Labs/issues) first if you want to report a problem, request material or discuss where an addition belongs.
+
+1. Create a branch for your addition. If you are not a collaborator, use a fork where forking is available.
+2. Add the files to the relevant lab, exam or project folder. Keep instructor material, submissions and practice separate, and note the source and semester. Share only material you have permission to share, without other students' personal information.
+3. Open a pull request against `main` with a short description of what you added or fixed. Include the lab number and semester when relevant.
+
+Small additions and corrections are welcome; no special template is needed. For the GitHub steps, see [creating a pull request from a fork](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request-from-a-fork).
 
 ## File conventions
 
