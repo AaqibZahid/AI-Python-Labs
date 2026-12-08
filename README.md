@@ -2,6 +2,14 @@
 
 A student archive of university Artificial Intelligence lab material, submitted work, and study notes. Collection and verification are in progress; this repository is kept private.
 
+## Confirmed course
+
+- Course: Artificial Intelligence Lab (AI-2002), BCS-6A
+- Term: Spring 2026; semester 6
+- Instructor shown in the course stream: Abdullah Shaikh
+- Source: [Google Classroom]([private link removed] (university account access required)
+- Access verified through the existing signed-in Chrome tab. Full course collection and submission verification are pending.
+
 ## Collection workflow
 
 1. Confirm the course, semester, and instructor using its Google Classroom.
