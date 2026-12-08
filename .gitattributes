@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# Preserve original course artifacts byte for byte, including notebook outputs.
+*.ipynb -text
+*.csv -text
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.pkl binary
+labs/**/*.py -text
