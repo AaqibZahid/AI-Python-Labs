@@ -1,0 +1,14 @@
+# Local discovery records and account/session data
+.local-archive/
+.env
+.env.*
+!.env.example
+credentials*.json
+token*.json
+
+# Notebook and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
