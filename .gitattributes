@@ -9,4 +9,3 @@
 *.jpg binary
 *.pkl binary
 labs/**/*.py -text
-project/source/** -text

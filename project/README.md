@@ -3,8 +3,9 @@
 [Course index](../README.md)
 
 - [Original proposal template](materials/proposal-template.pdf)
-- [Existing project source](source/)
-- [Original project README](source/README.md)
-- [Original license](source/LICENSE)
+- [Project repository on Student's profile](https://github.com/AaqibZahid/AL2002-Contextual-Multi-Arm-Recommendation-System)
+- [Zubair Ahmed's original repository](https://github.com/zahmed02/AL2002-Contextual-Multi-Arm-Recommendation-System)
 
-The source folder preserves the existing local course project at commit `a353104`, including its 37 tracked files. Large release assets and raw datasets are not included in this source snapshot. The original project repository was not changed.
+**Contextual Multi-Arm Recommendation System** was originally created by Zubair Ahmed. The link on Student's profile points to his copy of that project. Refer to the project repository for source code, setup instructions and licensing.
+
+This lab archive keeps the instructor's proposal template; the project source is maintained in its separate repository.

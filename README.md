@@ -21,7 +21,8 @@ Artificial Intelligence Lab (**AI-2002 / AL-2002**) · **Semester 6, Spring 2026
 - [Course outline](course/outline.pdf)
 - [Midterm material](exams/midterm/)
 - [Final practice](exams/final/)
-- [Course project](project/)
+- [Course project — Contextual Multi-Arm Recommendation System](https://github.com/AaqibZahid/AL2002-Contextual-Multi-Arm-Recommendation-System)
+- [Project proposal template and credits](project/)
 - [File inventory and original filenames](FILE-INDEX.md)
 - [Attribution](ATTRIBUTION.md)
 
@@ -32,7 +33,7 @@ The following material is not currently included:
 - Submitted notebooks for Labs 05, 07, 09 and 11. Available manuals and local practice are listed above.
 - `Social_Network_Ads.csv`, used by the Lab 10 notebook.
 - Verified original midterm/final exam papers and exam submissions. The existing paper-named notebooks are local practice.
-- A completed project proposal, final report or evaluation video. The proposal template and project source are included.
+- A completed project proposal, final report or evaluation video. The proposal template is included; the project source is linked above.
 - A verified corrected version of the Lab 03 submission; the available notebook is retained.
 
 If you have any of these files, or other relevant material from this AI lab course, contributions are welcome.
@@ -52,8 +53,8 @@ Small additions and corrections are welcome; no special template is needed. For 
 - `materials/`: original manuals, PDFs, task sheets and instructor examples.
 - `submissions/`: recovered submitted notebooks.
 - `practice/`: files that already existed locally, kept separate from submissions.
-- `project/source/`: a snapshot of the existing course project, with its original README and license.
+- `project/`: the proposal template and a link to the separate project repository.
 
 Original content and stored notebook outputs have been retained. Different local/submitted versions are kept separately. There are no newly authored lab tasks, solutions or teaching notes.
 
-The archive contains 84 preserved files, including 28 notebooks. Source filenames and SHA-256 hashes are recorded in [archive-manifest.json](archive-manifest.json). This is an archive of available material, not a claim that every historical submission or required dataset was recovered.
+The archive contains 47 preserved files, including 23 notebooks. Source filenames and SHA-256 hashes are recorded in [archive-manifest.json](archive-manifest.json). This is an archive of available material, not a claim that every historical submission or required dataset was recovered.
