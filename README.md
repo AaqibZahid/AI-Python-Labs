@@ -17,10 +17,10 @@ To locate a particular file, refer to the [file inventory](FILE-INDEX.md). For m
 | [03](labs/03-intelligent-agents/README.md) | Intelligent agents | Manual / tasks, Original and corrected submissions |
 | [04](labs/04-uninformed-search/README.md) | Uninformed search | Manual / tasks, Submitted notebook |
 | [05](labs/05-informed-search/README.md) | Informed search | Manual / tasks |
-| [06](labs/06-local-search/README.md) | Local search | Manual / tasks, Submitted notebook |
+| [06](labs/06-local-search/README.md) | Local search | Manual / tasks, Instructor example, Submitted notebook |
 | [07](labs/07-csp/README.md) | Constraint satisfaction | Manual / tasks, Task 01 attempt and practice |
 | [08](labs/08-adversarial-search/README.md) | Adversarial search | Manual / tasks, Submitted notebook, Existing practice |
-| [09](labs/09-probabilistic-models/README.md) | Bayesian networks and Markov models | Manual / tasks |
+| [09](labs/09-probabilistic-models/README.md) | Bayesian networks and Markov models | Manual / tasks, Instructor example |
 | [10](labs/10-supervised-learning/README.md) | Supervised learning | Manual / tasks, Submitted notebook, Dataset |
 | [11](labs/11-unsupervised-learning/README.md) | Unsupervised learning | Manual / tasks |
 
@@ -42,7 +42,7 @@ Have one of these? Add it on a branch or fork, then use **Start a PR** and selec
 
 | Missing material | Contribute |
 | --- | --- |
-| Lab 05 submitted work | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+05+submitted+work&body=Material%3A+Lab+05+submitted+work%0ASuggested+location%3A+labs%2F05-informed-search%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Lab 05 student work | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+05+student+work&body=Material%3A+Lab+05+student+work%0ASuggested+location%3A+labs%2F05-informed-search%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
 | Complete Lab 07 student work (Task 01 attempt is included) | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+complete+Lab+07+student+work&body=Material%3A+complete+Lab+07+student+work%0ASuggested+location%3A+labs%2F07-csp%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
 | Lab 09 student work, if available | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+09+student+work&body=Material%3A+Lab+09+student+work%0ASuggested+location%3A+labs%2F09-probabilistic-models%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
 | Lab 11 student work, if available | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+11+student+work&body=Material%3A+Lab+11+student+work%0ASuggested+location%3A+labs%2F11-unsupervised-learning%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
@@ -72,4 +72,4 @@ Small additions and corrections are welcome; no special template is needed. For 
 
 Personal identifiers, private links, document metadata and notebook outputs have been removed for privacy. Academic content is retained except where redaction was necessary. Different local/submitted versions are kept separately. There are no newly authored lab tasks, solutions or teaching notes.
 
-The archive contains 54 archived files, including 25 notebooks. Anonymized source labels and current file SHA-256 hashes are recorded in [archive-manifest.json](archive-manifest.json). This is an archive of available material, not a claim that every historical submission or required dataset was recovered.
+The archive contains 54 material files, including 25 notebooks. Anonymized source labels and current file SHA-256 hashes are recorded in [archive-manifest.json](archive-manifest.json). This is an archive of available material, not a claim that every historical submission or required dataset was recovered.

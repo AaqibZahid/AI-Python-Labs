@@ -8,4 +8,4 @@ Original course files and existing student work.
 
 - [Lab 05 Informed Search.pdf](<materials/manual.pdf>)
 
-No submitted notebook was recovered for this folder.
+No student-work file has been archived for this folder.
