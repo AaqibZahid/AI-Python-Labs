@@ -13,7 +13,7 @@ Artificial Intelligence Lab (**AI-2002 / AL-2002**) · **Semester 6, Spring 2026
 | [07](labs/07-csp/) | Constraint satisfaction | Manual / tasks, Existing practice |
 | [08](labs/08-adversarial-search/) | Adversarial search | Manual / tasks, Submitted notebook, Existing practice |
 | [09](labs/09-probabilistic-models/) | Bayesian networks and Markov models | Manual / tasks |
-| [10](labs/10-supervised-learning/) | Supervised learning | Manual / tasks, Submitted notebook |
+| [10](labs/10-supervised-learning/) | Supervised learning | Manual / tasks, Submitted notebook, Dataset |
 | [11](labs/11-unsupervised-learning/) | Unsupervised learning | Manual / tasks |
 
 ## Other material
@@ -30,7 +30,7 @@ Artificial Intelligence Lab (**AI-2002 / AL-2002**) · **Semester 6, Spring 2026
 
 The following material is not currently included:
 
-- Submitted notebooks for Labs 05, 07, 09 and 11. Available manuals and local practice are listed above.
+- Personal submitted work for Labs 05, 07, 09 and 11. Available manuals and local practice are listed above.
 - Personal marked exam submissions and the exact 6 May 2026 final paper. Other Spring 2026 question papers are included under the exam folders; the paper-named notebooks remain local practice.
 - A completed project proposal, final report or evaluation video. The proposal template is included; the project source is linked above.
 
