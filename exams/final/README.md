@@ -15,3 +15,9 @@ Existing instructor files and local practice, kept separately.
 - [practice-task1.ipynb](<practice/machine-learning/practice-task1.ipynb>)
 - [paper-sec-H.ipynb](<practice/section-h-paper-local.ipynb>)
 - [paper-Sec-H.ipynb](<practice/section-h-paper-practice.ipynb>)
+
+## Community question-paper scan
+
+- [Spring 2026 final, source-labeled 5 May, Paper A](past-papers/2026-05-05-paper-a.pdf)
+
+Downloaded unchanged from [FAST-NUCES-Hub's semester 6 archive](https://github.com/FAST-NUCES-Hub/FAST-KHI-Semester-6/tree/main/Artificial%20Intelligence%20%28LAB%29/Past%20Papers/Finals). The original scan is photographed and its header is cropped. The date and paper variant come from the source filename; this is not presented as the exact 6 May BCS-6A paper. Source URL and file hash are recorded in the manifest.

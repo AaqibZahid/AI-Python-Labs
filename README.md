@@ -31,7 +31,7 @@ Artificial Intelligence Lab (**AI-2002 / AL-2002**) · **Semester 6, Spring 2026
 The following material is not currently included:
 
 - Submitted notebooks for Labs 05, 07, 09 and 11. Available manuals and local practice are listed above.
-- Verified original midterm/final exam papers and exam submissions. The existing paper-named notebooks are local practice.
+- Personal marked exam submissions and the exact 6 May 2026 final paper. Other Spring 2026 question papers are included under the exam folders; the paper-named notebooks remain local practice.
 - A completed project proposal, final report or evaluation video. The proposal template is included; the project source is linked above.
 
 If you have any of these files, or other relevant material from this AI lab course, contributions are welcome.
@@ -55,4 +55,4 @@ Small additions and corrections are welcome; no special template is needed. For 
 
 Original content and stored notebook outputs have been retained. Different local/submitted versions are kept separately. There are no newly authored lab tasks, solutions or teaching notes.
 
-The archive contains 50 preserved files, including 25 notebooks. Source filenames and SHA-256 hashes are recorded in [archive-manifest.json](archive-manifest.json). This is an archive of available material, not a claim that every historical submission or required dataset was recovered.
+The archive contains 54 preserved files, including 25 notebooks. Source filenames and SHA-256 hashes are recorded in [archive-manifest.json](archive-manifest.json). This is an archive of available material, not a claim that every historical submission or required dataset was recovered.

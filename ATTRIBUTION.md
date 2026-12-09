@@ -9,3 +9,5 @@ This is a student archive of existing course material, not an official universit
 The repository remains private. No blanket redistribution license is asserted over third-party course documents or datasets.
 
 The Lab 10 `Social_Network_Ads.csv` was downloaded from [Avik-Jain/100-Days-Of-ML-Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code/blob/master/datasets/Social_Network_Ads.csv) and checked against the original notebook outputs. Source and file hashes are recorded in the manifest.
+
+The additional Spring 2026 exam PDFs were downloaded unchanged from [FAST-NUCES-Hub/FAST-KHI-Semester-6](https://github.com/FAST-NUCES-Hub/FAST-KHI-Semester-6/tree/main/Artificial%20Intelligence%20%28LAB%29/Past%20Papers). Their original filenames, source URLs, hashes and scan-label limitations are retained in the manifest and exam indexes.
