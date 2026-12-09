@@ -1,28 +1,36 @@
 Artificial Intelligence Lab (**AI-2002 / AL-2002**) · **Semester 6, Spring 2026** · FAST-NUCES Karachi · BCS-6A.
 
+## How to use this repo
+
+1. Start with the [course outline](course/outline.pdf), then choose a lab below. Its README lists the available files. Read the manual and attempt the tasks before comparing with submissions or practice notebooks; student work is not an official answer key.
+2. Open `.ipynb` files in Jupyter Notebook or JupyterLab and run cells in order, keeping datasets beside the notebook where provided. Outputs were cleared for privacy; rerunning requires the packages and data used by that notebook.
+3. For revision, see the [midterm guide](exams/midterm/README.md) and [final guide](exams/final/README.md) for question papers, practice files and scan limitations.
+
+To locate a particular file, refer to the [file inventory](FILE-INDEX.md). For material sources and credits, see [Attribution](ATTRIBUTION.md); for the project code and proposal template, see the [project guide](project/README.md). Check [Missing material](#missing-material) for gaps, and [Contributing](#contributing) if you want to add a file or suggest a correction.
+
 ## Labs
 
 | Lab | Topic | Material |
 | --- | --- | --- |
-| [01](labs/01-python/) | Python | Manual / tasks, Submitted notebook, Initial backup |
-| [02](labs/02-oop/) | OOP in Python | Manual / tasks, Submitted notebook |
-| [03](labs/03-intelligent-agents/) | Intelligent agents | Manual / tasks, Original and corrected submissions |
-| [04](labs/04-uninformed-search/) | Uninformed search | Manual / tasks, Submitted notebook |
-| [05](labs/05-informed-search/) | Informed search | Manual / tasks |
-| [06](labs/06-local-search/) | Local search | Manual / tasks, Submitted notebook |
-| [07](labs/07-csp/) | Constraint satisfaction | Manual / tasks, Existing practice |
-| [08](labs/08-adversarial-search/) | Adversarial search | Manual / tasks, Submitted notebook, Existing practice |
-| [09](labs/09-probabilistic-models/) | Bayesian networks and Markov models | Manual / tasks |
-| [10](labs/10-supervised-learning/) | Supervised learning | Manual / tasks, Submitted notebook, Dataset |
-| [11](labs/11-unsupervised-learning/) | Unsupervised learning | Manual / tasks |
+| [01](labs/01-python/README.md) | Python | Manual / tasks, Submitted notebook, Initial backup |
+| [02](labs/02-oop/README.md) | OOP in Python | Manual / tasks, Submitted notebook |
+| [03](labs/03-intelligent-agents/README.md) | Intelligent agents | Manual / tasks, Original and corrected submissions |
+| [04](labs/04-uninformed-search/README.md) | Uninformed search | Manual / tasks, Submitted notebook |
+| [05](labs/05-informed-search/README.md) | Informed search | Manual / tasks |
+| [06](labs/06-local-search/README.md) | Local search | Manual / tasks, Submitted notebook |
+| [07](labs/07-csp/README.md) | Constraint satisfaction | Manual / tasks, Existing practice |
+| [08](labs/08-adversarial-search/README.md) | Adversarial search | Manual / tasks, Submitted notebook, Existing practice |
+| [09](labs/09-probabilistic-models/README.md) | Bayesian networks and Markov models | Manual / tasks |
+| [10](labs/10-supervised-learning/README.md) | Supervised learning | Manual / tasks, Submitted notebook, Dataset |
+| [11](labs/11-unsupervised-learning/README.md) | Unsupervised learning | Manual / tasks |
 
 ## Other material
 
 - [Course outline](course/outline.pdf)
-- [Midterm material](exams/midterm/)
-- [Final practice](exams/final/)
+- [Midterm material](exams/midterm/README.md)
+- [Final practice](exams/final/README.md)
 - [Course project — Contextual Multi-Arm Recommendation System](https://github.com/AaqibZahid/AL2002-Contextual-Multi-Arm-Recommendation-System)
-- [Project proposal template and credits](project/)
+- [Project proposal template and credits](project/README.md)
 - [File inventory and source labels](FILE-INDEX.md)
 - [Attribution](ATTRIBUTION.md)
 
