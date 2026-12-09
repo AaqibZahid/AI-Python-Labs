@@ -36,13 +36,23 @@ To locate a particular file, refer to the [file inventory](FILE-INDEX.md). For m
 
 ## Missing material
 
-The following material is not currently included:
+Have one of these? Add it on a branch or fork, then use **Start a PR** and select your branch. Each link supplies a suggested title and description; it cannot upload files or submit the PR for you. See [Contributing](#contributing) for the steps.
 
-- Personal submitted work for Labs 05, 07, 09 and 11. Available manuals and local practice are listed above.
-- Personal marked exam submissions and the exact 6 May 2026 final paper. Other Spring 2026 question papers are included under the exam folders; the paper-named notebooks remain local practice.
-- A completed project proposal, final report or evaluation video. The proposal template is included; the project source is linked above.
+| Missing material | Contribute |
+| --- | --- |
+| Lab 05 submitted work | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+05+submitted+work&body=Material%3A+Lab+05+submitted+work%0ASuggested+location%3A+labs%2F05-informed-search%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Lab 07 submitted work | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+07+submitted+work&body=Material%3A+Lab+07+submitted+work%0ASuggested+location%3A+labs%2F07-csp%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Lab 09 submitted work | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+09+submitted+work&body=Material%3A+Lab+09+submitted+work%0ASuggested+location%3A+labs%2F09-probabilistic-models%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Lab 11 submitted work | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+11+submitted+work&body=Material%3A+Lab+11+submitted+work%0ASuggested+location%3A+labs%2F11-unsupervised-learning%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Anonymized marked exam submissions | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+anonymized+marked+exam+submissions&body=Material%3A+Anonymized+marked+exam+submissions%0ASuggested+location%3A+the+relevant+exams%2F+folder%2C+separate+from+question+papers+and+practice%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| The exact 6 May 2026 final question paper | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+6+May+2026+final+question+paper&body=Material%3A+The+exact+6+May+2026+final+question+paper%0ASuggested+location%3A+exams%2Ffinal%2Fpast-papers%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Completed project proposal | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+completed+project+proposal&body=Material%3A+Completed+project+proposal%0ASuggested+location%3A+project%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Final project report | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+final+project+report&body=Material%3A+Final+project+report%0ASuggested+location%3A+project%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Project evaluation video or a shareable link | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+project+evaluation+video&body=Material%3A+Project+evaluation+video+or+a+shareable+link%0ASuggested+location%3A+project%2F+%28a+shareable+link+is+welcome+for+a+large+video%29%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
 
-If you have any of these files, or other relevant material from this AI lab course, contributions are welcome.
+Available lab manuals and local practice are listed above. Other Spring 2026 exam papers are indexed in the [midterm](exams/midterm/README.md) and [final](exams/final/README.md) guides. The [project guide](project/README.md) links the proposal template and separate source repository.
+
+Other relevant course material and corrections are welcome too.
 
 ## Contributing
 
