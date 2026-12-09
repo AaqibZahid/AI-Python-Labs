@@ -53,3 +53,4 @@ Original filenames are shown even when their archive paths were made consistent.
 | [exams/final/practice/machine-learning/practice-task-2.ipynb](<exams/final/practice/machine-learning/practice-task-2.ipynb>) | practice-task-2.ipynb | local-practice |
 | [exams/final/practice/machine-learning/practice-task-3.ipynb](<exams/final/practice/machine-learning/practice-task-3.ipynb>) | practice-task-3.ipynb | local-practice |
 | [exams/final/practice/machine-learning/practice-task1.ipynb](<exams/final/practice/machine-learning/practice-task1.ipynb>) | practice-task1.ipynb | local-practice |
+| [labs/10-supervised-learning/submissions/Social_Network_Ads.csv](<labs/10-supervised-learning/submissions/Social_Network_Ads.csv>) | Social_Network_Ads.csv | external-dataset |

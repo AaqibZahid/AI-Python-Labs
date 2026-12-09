@@ -31,7 +31,6 @@ Artificial Intelligence Lab (**AI-2002 / AL-2002**) · **Semester 6, Spring 2026
 The following material is not currently included:
 
 - Submitted notebooks for Labs 05, 07, 09 and 11. Available manuals and local practice are listed above.
-- `Social_Network_Ads.csv`, used by the Lab 10 notebook.
 - Verified original midterm/final exam papers and exam submissions. The existing paper-named notebooks are local practice.
 - A completed project proposal, final report or evaluation video. The proposal template is included; the project source is linked above.
 - A verified corrected version of the Lab 03 submission; the available notebook is retained.
@@ -57,4 +56,4 @@ Small additions and corrections are welcome; no special template is needed. For 
 
 Original content and stored notebook outputs have been retained. Different local/submitted versions are kept separately. There are no newly authored lab tasks, solutions or teaching notes.
 
-The archive contains 47 preserved files, including 23 notebooks. Source filenames and SHA-256 hashes are recorded in [archive-manifest.json](archive-manifest.json). This is an archive of available material, not a claim that every historical submission or required dataset was recovered.
+The archive contains 48 preserved files, including 23 notebooks. Source filenames and SHA-256 hashes are recorded in [archive-manifest.json](archive-manifest.json). This is an archive of available material, not a claim that every historical submission or required dataset was recovered.

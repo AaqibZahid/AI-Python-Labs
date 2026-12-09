@@ -344,6 +344,16 @@
       "kind": "local-practice",
       "bytes": 646778,
       "sha256": "264bdc55855b5f1fb0faf374f0ad876afa76f3db4d3776a9340163deb3a0094d"
+    },
+    {
+      "path": "labs/10-supervised-learning/submissions/Social_Network_Ads.csv",
+      "original_filename": "Social_Network_Ads.csv",
+      "kind": "external-dataset",
+      "source_url": "https://github.com/Avik-Jain/100-Days-Of-ML-Code/blob/master/datasets/Social_Network_Ads.csv",
+      "source_blob_sha": "e139deabf505a3547a057088a49fc86c039b246c",
+      "verification": "400 rows, columns, first five records and numeric summaries match the saved notebook; reproduced accuracy 0.88 and confusion matrix [[61,2],[10,27]].",
+      "sha256": "0904954f013068b32ce10606bb26ef45da020732cdd48d0f1d61f4bcc14b3742",
+      "bytes": 10926
     }
   ]
 }
