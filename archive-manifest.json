@@ -3,430 +3,427 @@
   "files": [
     {
       "path": "course/outline.pdf",
-      "original_filename": "AI Lab Sp 2026 Outline.pdf",
       "kind": "outline",
-      "sha256": "028ebc12fdfa1c6d7da4de5aab7d023ec9ac8ef21ce36c7d84d5e1c063d37af7",
-      "bytes": 270983
+      "sha256": "1c8fdc046cd762bd9f06fa5c14a33d0a548ad0cd54dd4f83b2301fef96e378cf",
+      "bytes": 284387,
+      "source_filename": "AI Lab Sp 2026 Outline.pdf"
     },
     {
       "path": "labs/01-python/materials/manual.docx",
-      "original_filename": "Lab 01 Intro to Python.docx",
       "kind": "instructor-material",
-      "sha256": "0c0967fced9a1190bffff4c9c98c9740ac9ed64212419f0006321fda26ef60ab",
-      "bytes": 1556235
+      "sha256": "f6cea0a93b3913f9dcc548636605911162501dc5cda64231b89e72649a795832",
+      "bytes": 1555401,
+      "source_filename": "Lab 01 Intro to Python.docx"
     },
     {
       "path": "labs/01-python/materials/tasks.pdf",
-      "original_filename": "Lab 01 - In Lab Tasks - AI.pdf",
       "kind": "instructor-material",
-      "sha256": "9b73e08274e20ac55656d463521da326733b96ceeea052ca68b338a4689cf148",
-      "bytes": 460805
+      "sha256": "4200056e16ebecef6bfa030dde4da207ba43f6c18e1ea0ba1821936b63f19180",
+      "bytes": 468518,
+      "source_filename": "Lab 01 - In Lab Tasks - AI.pdf"
     },
     {
       "path": "labs/02-oop/materials/manual.docx",
-      "original_filename": "Lab 02 OOP in Python.docx",
       "kind": "instructor-material",
-      "sha256": "39ed815e108d97a46165cc0776c185000418506eecd0133c394fdd2674a4ca25",
-      "bytes": 237060
+      "sha256": "4d5e54b1a51dda1396ca62fa4955405128cc8f33a6bb6cc63b402ca3ff1e8f62",
+      "bytes": 232425,
+      "source_filename": "Lab 02 OOP in Python.docx"
     },
     {
       "path": "labs/02-oop/materials/tasks.pdf",
-      "original_filename": "Lab 02 - In Lab Tasks - AI.pdf",
       "kind": "instructor-material",
-      "sha256": "66c8c399817e9659120e9ae293533030db3a3cf6058945f67a77ffe53743ac31",
-      "bytes": 292363
+      "sha256": "a3573714d8e30c93631098a7e9ee31f72c60979384442e13fc9cba10132dd33b",
+      "bytes": 304761,
+      "source_filename": "Lab 02 - In Lab Tasks - AI.pdf"
     },
     {
       "path": "labs/03-intelligent-agents/materials/manual.pdf",
-      "original_filename": "Lab3 AI.pdf",
       "kind": "instructor-material",
-      "sha256": "437e843d2ce18347840dd54830c71645aa64e80c09e0fe6623c198855bec74a4",
-      "bytes": 758835
+      "sha256": "3e21d1f6071f2fe692196d08a1add3cfd20f5be48e2ac24448511d1a63deda46",
+      "bytes": 895646,
+      "source_filename": "Lab3 AI.pdf"
     },
     {
       "path": "labs/03-intelligent-agents/materials/tasks.pdf",
-      "original_filename": "AI LAB 03 - TASKS.pdf",
       "kind": "instructor-material",
-      "sha256": "abf21e02e268bba550a9e3265d27fad629793ce14ebda40077229b388db39bc9",
-      "bytes": 243508
+      "sha256": "d4f34bf81bf3841b9e075a6ffd50f3b92805cfc8a236dce74c1abeea4cb7c95b",
+      "bytes": 251813,
+      "source_filename": "AI LAB 03 - TASKS.pdf"
     },
     {
       "path": "labs/04-uninformed-search/materials/manual.pdf",
-      "original_filename": "AI Lab 04 - Manual.pdf",
       "kind": "instructor-material",
-      "sha256": "817b505e6dc1579935b369cdc48c26ece8119b929644f04bb2ed47d8c45a6b8a",
-      "bytes": 467413
+      "sha256": "137a093038341b74bcd003cfec5c2f9e9b0e48e4b9ed3b7dfdf6c46958b05619",
+      "bytes": 522310,
+      "source_filename": "AI Lab 04 - Manual.pdf"
     },
     {
       "path": "labs/04-uninformed-search/materials/tasks.pdf",
-      "original_filename": "AI Lab 04 - Tasks.pdf",
       "kind": "instructor-material",
-      "sha256": "d81af1993f4d6752d2739f283f268d4d9db72d88dab9e7ba0ceefe5e5f2aeb7c",
-      "bytes": 213788
+      "sha256": "3afbef039ee15eb63fd06e63732982a36baa65e2c2e007562af7e52650acdb7b",
+      "bytes": 225878,
+      "source_filename": "AI Lab 04 - Tasks.pdf"
     },
     {
       "path": "labs/05-informed-search/materials/manual.pdf",
-      "original_filename": "Lab 05 Informed Search.pdf",
       "kind": "instructor-material",
-      "sha256": "b46341039b0d037b9f6362fd572f4c71b33ec7a248a0a2ff4453dcf7238b53a4",
-      "bytes": 680000
+      "sha256": "168d701fe66e992021b5284e373844c02c9ee5423075a45d382531774b58e7a7",
+      "bytes": 667423,
+      "source_filename": "Lab 05 Informed Search.pdf"
     },
     {
       "path": "labs/06-local-search/materials/manual.pdf",
-      "original_filename": "Lab 06 Local Search.pdf",
       "kind": "instructor-material",
-      "sha256": "01ddcd7207747c987a9ba2a2dc060387d669eb08f2e58d14ee58b4a7c138ba4b",
-      "bytes": 653477
+      "sha256": "ccbd8da3fb118f665150e47af7786def2439c5c0c2532e83847937784a44d35e",
+      "bytes": 699411,
+      "source_filename": "Lab 06 Local Search.pdf"
     },
     {
       "path": "labs/06-local-search/materials/tasks.pdf",
-      "original_filename": "AI Lab 06 - Tasks.pdf",
       "kind": "instructor-material",
-      "sha256": "069470f66765245bfa3a6af2f70735751fb78e5566c39cc6ddd6cbc8002c7fda",
-      "bytes": 253474
+      "sha256": "91dd4cdd845dadd6a1d52e006773f3d9ee5d4feec27685b6e32e02a7e66aa911",
+      "bytes": 270194,
+      "source_filename": "AI Lab 06 - Tasks.pdf"
     },
     {
       "path": "labs/06-local-search/materials/instructor-ga-demo.ipynb",
-      "original_filename": "GA_CODE.ipynb",
       "kind": "instructor-code",
-      "sha256": "c0d67189be0e7fa8067aeac38d37586ba263375fbf916a030e33fc0b8b8c12c8",
-      "bytes": 13246
+      "sha256": "30c11739a21e6f3b96144071c01a8362e53c80ea4cf3255472186eea5215747d",
+      "bytes": 11104,
+      "source_filename": "GA_CODE.ipynb"
     },
     {
       "path": "labs/07-csp/materials/manual.pdf",
-      "original_filename": "AI Lab 07 - Manual.pdf",
       "kind": "instructor-material",
-      "sha256": "6eddc3b914f241ec4038aa73502f83275081353a7340e9bb8ee05ec675b37cda",
-      "bytes": 987528
+      "sha256": "62fc3032a4c3941719d0bbf9301087605d52d2e85a55bb7d232b3b3cfd86be4b",
+      "bytes": 1063662,
+      "source_filename": "AI Lab 07 - Manual.pdf"
     },
     {
       "path": "labs/07-csp/materials/tasks.pdf",
-      "original_filename": "AI Lab 07 - Tasks.pdf",
       "kind": "instructor-material",
-      "sha256": "5fc0cd844c9a6348e6400ff48032fc249af80e6f0c99b90f5f0dcbf5a6535ed9",
-      "bytes": 423455
+      "sha256": "3e93e69800c805d62615c71fd86cb8ae5f51f078f410c99bd8eb0caf574fadd7",
+      "bytes": 428372,
+      "source_filename": "AI Lab 07 - Tasks.pdf"
     },
     {
       "path": "labs/08-adversarial-search/materials/manual.docx",
-      "original_filename": "AI Lab Manual 08.docx",
       "kind": "instructor-material",
-      "sha256": "f93bbbf5bd632fa578bf3806e936d9431fc2b2fc6b16d71da185aea73f01ebcf",
-      "bytes": 1432806
+      "sha256": "466df9faa97ba48dd96995968fb5f190ebb42902e925d00128175e8bb1cf7263",
+      "bytes": 1431844,
+      "source_filename": "AI Lab Manual 08.docx"
     },
     {
       "path": "labs/09-probabilistic-models/materials/manual.pdf",
-      "original_filename": "Lab 09 Bayesian Network & Markov Model (1).pdf",
       "kind": "instructor-material",
-      "sha256": "62a124070522ba090d2e9aa8f39b300516d872852d8b22600c03195143195044",
-      "bytes": 648237
+      "sha256": "8dfbecae3c7f847a6115794bf14b1308bb8641646fee8fd0949499eb4e7335e7",
+      "bytes": 637973,
+      "source_filename": "Lab 09 Bayesian Network & Markov Model (1).pdf"
     },
     {
       "path": "labs/09-probabilistic-models/materials/instructor-bayesian-demo.ipynb",
-      "original_filename": "BN_Problem.ipynb",
       "kind": "instructor-code",
-      "sha256": "2d9919675fd030bc77b96c1538443e68d1d843b3ed88e9585cb671baf64f4aca",
-      "bytes": 11351
+      "sha256": "5c9a07e6bbeef926e1ed33ff80cc6f88881f12e52ae308e4765b14d431abc1c2",
+      "bytes": 3021,
+      "source_filename": "BN_Problem.ipynb"
     },
     {
       "path": "labs/10-supervised-learning/materials/manual.docx",
-      "original_filename": "Lab 10 Supervised Learning (Part A).docx",
       "kind": "instructor-material",
-      "sha256": "c7985c4b48dd7aecf98cff3eee2f3e66b72d93b8f4d369546cdd68c6599367d9",
-      "bytes": 294205
+      "sha256": "bf1ddcf73dcd92cff5fb77a15fe56aca5c6c520b003732c80ad5abe5ce181e90",
+      "bytes": 290413,
+      "source_filename": "Lab 10 Supervised Learning (Part A).docx"
     },
     {
       "path": "labs/10-supervised-learning/materials/class-task.png",
-      "original_filename": "Class Task.png",
       "kind": "instructor-material",
-      "sha256": "30dd50d061986d1151ef6a246d11fa285a6c921c7f32f6a34fb1615f39cf4e34",
-      "bytes": 64369
+      "sha256": "e9bdee12949966d80553cc5e223214f4fb5604820dd7bd76ad72723f2f0743be",
+      "bytes": 61324,
+      "source_filename": "Class Task.png"
     },
     {
       "path": "labs/11-unsupervised-learning/materials/manual-originally-named-12.docx",
-      "original_filename": "AI Lab Manual 12.docx",
       "kind": "instructor-material",
-      "sha256": "6598fc6dab9d2da4688deb834c068fdad3a9b194d9e4993431dfa49cffc050ca",
-      "bytes": 508562
+      "sha256": "59deacfdc080fab4bb6f6265e27aaef87e449b8ecccf914b03bec2deb5e683ec",
+      "bytes": 508098,
+      "source_filename": "AI Lab Manual 12.docx"
     },
     {
       "path": "exams/midterm/instructor-practice.pdf",
-      "original_filename": "Practice Questions for Mid Term Lab Exam of AI.pdf",
       "kind": "instructor-practice",
-      "sha256": "68074092442795b4dff5d36c85a5dd1fd5d0d9329641750c537367c2f5f3fb3e",
-      "bytes": 136540
+      "sha256": "935805348629581640d30214ab23f01d6290366657b7e773f04dd3b7c5083b77",
+      "bytes": 148308,
+      "source_filename": "Practice Questions for Mid Term Lab Exam of AI.pdf"
     },
     {
       "path": "exams/final/materials/ml-practice-tasks.pdf",
-      "original_filename": "ML tasks.pdf",
       "kind": "instructor-practice",
-      "sha256": "2b97c1159bd857e115cc681abc30aaa0782ea01ed83331a46eee4563a3972101",
-      "bytes": 250212
+      "sha256": "aa6d5ed69e1e69271a7e1da0d237588a93b7ca6096bc73818118768f073a997f",
+      "bytes": 259833,
+      "source_filename": "ML tasks.pdf"
     },
     {
       "path": "exams/final/materials/ml-scope.pdf",
-      "original_filename": "ML.pdf",
       "kind": "instructor-material",
-      "sha256": "0b47cdc73e2b00c9a75affad2d43d8ca8bd29363e3b3b5470cd86db3bd059ce9",
-      "bytes": 246274
+      "sha256": "a33f2e506dbe8ab1c4f064de130951102eaee570092f42ca280bdd14bed3b601",
+      "bytes": 258545,
+      "source_filename": "ML.pdf"
     },
     {
       "path": "project/materials/proposal-template.pdf",
-      "original_filename": "AI_Project_Proposal.pdf",
       "kind": "instructor-material",
-      "sha256": "64d69ccefe7907a2a1263572a34476b43673f21d95063c9f602355a12a42b620",
-      "bytes": 58504
+      "sha256": "de31116b6e230473a953d170f00f39498de8748ecbcc221905c51a161130a6bb",
+      "bytes": 60410,
+      "source_filename": "AI_Project_Proposal.pdf"
     },
     {
       "path": "labs/01-python/submissions/submitted.ipynb",
-      "original_filename": "lab 01 - STUDENT_ID - AI lab.ipynb",
       "kind": "student-submission",
-      "sha256": "b9bb2f6ee922865de0e0a831a84cebf8091d3d1245b2e29f0bcde502b7890d6d",
-      "bytes": 12543
+      "sha256": "2e781f8de28bed20031fbd86b1ec74350d24640807d67b5d6da362d7719d6a5a",
+      "bytes": 7038,
+      "source_filename": "lab 01 - STUDENT_ID - AI lab.ipynb"
     },
     {
       "path": "labs/02-oop/submissions/submitted.ipynb",
-      "original_filename": "Lab_02_Student_STUDENT_ID.ipynb",
       "kind": "student-submission",
-      "sha256": "7a5a620b1f487ffa41948a57cd49941c6cef654177bc79ee6f7f5b79f644f6d8",
-      "bytes": 13578
+      "sha256": "3748461a34ce9ad21ab6dd0a93f15d9d81dce00ca0d6fa4e1e66efd2b03b7c8d",
+      "bytes": 9490,
+      "source_filename": "Lab_02_Student_STUDENT_ID.ipynb"
     },
     {
       "path": "labs/03-intelligent-agents/submissions/submitted.ipynb",
-      "original_filename": "Lab_03_Student_STUDENT_ID.ipynb",
       "kind": "student-submission",
-      "sha256": "d65b4464f0740a0739e1c403e9edc8f142df7188ac72895fac4e2926b24bbbcf",
-      "bytes": 5785
+      "sha256": "d753988256eca989e88c579dbc20d6db2cd6a4256147d121a9169b0027b292f8",
+      "bytes": 4271,
+      "source_filename": "Lab_03_Student_STUDENT_ID.ipynb"
     },
     {
       "path": "labs/04-uninformed-search/submissions/submitted.ipynb",
-      "original_filename": "Lab 04 - Student - STUDENT_ID.ipynb",
       "kind": "student-submission",
-      "sha256": "6c161caf1ba2c6247057c2956b44f46cc26154d05cb6c251150d999a251ecdda",
-      "bytes": 9811
+      "sha256": "ce769d966b429f8e35c1b5ffbc75e1d5e93d74ba58a86a8ae57d38c8f213b4ec",
+      "bytes": 7904,
+      "source_filename": "Lab 04 - Student - STUDENT_ID.ipynb"
     },
     {
       "path": "labs/06-local-search/submissions/submitted.ipynb",
-      "original_filename": "lab-06-genetic-algo-solution.ipynb",
       "kind": "student-submission",
-      "sha256": "bd3f89c914face90ae49a06188ebda95b7e774359ba0887cf6f14b1052a1e326",
-      "bytes": 19390,
+      "sha256": "69d7aeb3dcf1f8dd8a246549c71e95e9e40050c78aecf1e02ebf4bf371926039",
+      "bytes": 17906,
       "alternate_original_filenames": [
         "lab-06-local-search-solution.ipynb"
-      ]
+      ],
+      "source_filename": "lab-06-genetic-algo-solution.ipynb"
     },
     {
       "path": "labs/08-adversarial-search/submissions/submitted.ipynb",
-      "original_filename": "lab-8-tasks.ipynb",
       "kind": "student-submission",
-      "sha256": "f0a582f79bdcb5a2ad60567d09f36e57249820287986449491743942f553c6db",
-      "bytes": 13440
+      "sha256": "231f87431ed909522cb0a926bc6e0b6c0828bb82cc74a589bb536790e16899e1",
+      "bytes": 11886,
+      "source_filename": "lab-8-tasks.ipynb"
     },
     {
       "path": "labs/10-supervised-learning/submissions/submitted.ipynb",
-      "original_filename": "lab-10-class-task.ipynb",
       "kind": "student-submission",
-      "sha256": "95ea1db8b656d1c852d8b84418fd00abbaef03db6a809a26deae369bb6635d45",
-      "bytes": 202858
+      "sha256": "02bdcff8f96a95c683d79d479772acfc6040fbb8327a68471c9699b12b8e6ef9",
+      "bytes": 5268,
+      "source_filename": "lab-10-class-task.ipynb"
     },
     {
       "path": "labs/08-adversarial-search/practice/lab-8-tasks-local.ipynb",
-      "original_filename": "lab-8-tasks.ipynb",
       "original_workspace_path": "lab 8/lab-8-tasks.ipynb",
       "kind": "local-practice",
-      "bytes": 13356,
-      "sha256": "76cfe51a832fc4dd8c7686ad017eff8c1a0f7d2c23f99e45091aa77bddf5c48a"
+      "bytes": 11886,
+      "sha256": "578e61d1cde5636779ee69c6c88c30f078f35e1d45776c6a983af54501f05cc6",
+      "source_filename": "lab-8-tasks.ipynb"
     },
     {
       "path": "exams/final/practice/section-h-paper-local.ipynb",
-      "original_filename": "paper-sec-H.ipynb",
       "original_workspace_path": "paper-sec-H.ipynb",
       "kind": "local-practice",
-      "bytes": 11035,
-      "sha256": "23143317eb7b0a80f3740f969c8354db5b6ca7e6f3042ad6e7e88690cb68b012"
+      "bytes": 10326,
+      "sha256": "b7e7bcf4e6d16d05b063cb7858a82266cd84fd936ae026cf3497e22c7461955a",
+      "source_filename": "paper-sec-H.ipynb"
     },
     {
       "path": "exams/final/practice/section-h-paper-practice.ipynb",
-      "original_filename": "paper-Sec-H.ipynb",
       "original_workspace_path": "final practice/paper-Sec-H.ipynb",
       "kind": "local-practice",
-      "bytes": 8282,
-      "sha256": "68137ed7112969b037653b0e8df9c76ee86678fb8bbb76f7effa3f840460f111"
+      "bytes": 7016,
+      "sha256": "3999da0ba8aa0e89f4ea6a472e50d5709dd6ec03426f0ece995d0adf037efe37",
+      "source_filename": "paper-Sec-H.ipynb"
     },
     {
       "path": "exams/final/practice/bayesian-network.ipynb",
-      "original_filename": "BN.ipynb",
       "original_workspace_path": "final practice/BN.ipynb",
       "kind": "local-practice",
-      "bytes": 9213,
-      "sha256": "3fc88e31db0f84dac065e32c1c136c1bacef7ebff599a35cd9b0775ec2faf730"
+      "bytes": 7724,
+      "sha256": "b4293489faba6326d8707b001bff35d90daa69c44bc3532c2e84cfc995f80a49",
+      "source_filename": "BN.ipynb"
     },
     {
       "path": "labs/07-csp/practice/draft.ipynb",
-      "original_filename": "draft.ipynb",
       "original_workspace_path": "final practice/csp/draft.ipynb",
       "kind": "local-practice",
-      "bytes": 7868,
-      "sha256": "b467781d3877f8648778ac44f63c9adeceffa6e62d100330fbf6bfe7bab85da1"
+      "bytes": 3970,
+      "sha256": "06c07fdba164ec19a12ee1a60068b02d51c7524fba0dfb9ebd57a07f3d7460ba",
+      "source_filename": "draft.ipynb"
     },
     {
       "path": "labs/07-csp/practice/lab-07-demo-codes.ipynb",
-      "original_filename": "lab-07-demo-codes.ipynb",
       "original_workspace_path": "final practice/csp/lab-07-demo-codes.ipynb",
       "kind": "local-practice",
-      "bytes": 18571,
-      "sha256": "dec73d9fcac1d94e4e54a69c14a1225824a9eda48b305a217c35502b8f2565c6"
+      "bytes": 14253,
+      "sha256": "38f577b3a50060446222e51dc7ab821519749509b5d87bcfc409f60a4c04d449",
+      "source_filename": "lab-07-demo-codes.ipynb"
     },
     {
       "path": "labs/07-csp/practice/lab-07-tasks.ipynb",
-      "original_filename": "lab-07-tasks.ipynb",
       "original_workspace_path": "final practice/csp/lab-07-tasks.ipynb",
       "kind": "local-practice",
-      "bytes": 3607,
-      "sha256": "c433144ffdb370c6c0d12b109789b5a32597d6904bc094192538dfc955aef117"
+      "bytes": 2095,
+      "sha256": "d7684395ff0740eb493ff9ee2137c0a8a3470339ddda517eb0206a8940ab9bf4",
+      "source_filename": "lab-07-tasks.ipynb"
     },
     {
       "path": "labs/07-csp/practice/practice-problem.ipynb",
-      "original_filename": "practice-problem.ipynb",
       "original_workspace_path": "final practice/csp/practice-problem.ipynb",
       "kind": "local-practice",
-      "bytes": 16471,
-      "sha256": "703d2fc4d5e89bd901fe887b0f4e9ea80b7bb891fa22396a2243aaae71ae1a10"
+      "bytes": 3406,
+      "sha256": "d6cbe7c988359e9118291f4f152c83cad68c622cb1479b8e25d7ec64685b4c2b",
+      "source_filename": "practice-problem.ipynb"
     },
     {
       "path": "labs/08-adversarial-search/practice/study-guide.ipynb",
-      "original_filename": "demo.ipynb",
       "original_workspace_path": "final practice/minimax-alphabeta-pruning/demo.ipynb",
       "kind": "local-practice",
-      "bytes": 21574,
-      "sha256": "6f4e1824d38aa18f439cc2b3913a0e12e6be43a32612a31650f69a52dd39745f"
+      "bytes": 18317,
+      "sha256": "f4f9be96452fe14f171de839f54fe0c5ba8dec67cd107f847a9c4d43afd034c8",
+      "source_filename": "demo.ipynb"
     },
     {
       "path": "exams/final/practice/machine-learning/guide.ipynb",
-      "original_filename": "guide.ipynb",
       "original_workspace_path": "final practice/ML/guide.ipynb",
       "kind": "local-practice",
-      "bytes": 302047,
-      "sha256": "2cdc7692b3b6b0afa44729a21ad93566446759b7b6e50aaf7adbc6e0a44d315b"
+      "bytes": 18117,
+      "sha256": "560bd3cf3b592609425f5b06fa941c7cc606cbe2857f0820bec9d659ae76cf3e",
+      "source_filename": "guide.ipynb"
     },
     {
       "path": "exams/final/practice/machine-learning/kmeans-tasks.ipynb",
-      "original_filename": "kmeans-tasks.ipynb",
       "original_workspace_path": "final practice/ML/kmeans-tasks.ipynb",
       "kind": "local-practice",
-      "bytes": 202079,
-      "sha256": "6ba7226011638c88d61da82f7133fcad93f0cd40b42476ca62b0c16a758b6586"
+      "bytes": 10705,
+      "sha256": "52284228d21e1ff8f7faa65c6e22098a5b1af1078ab0cf84f7441f64f4f30f7a",
+      "source_filename": "kmeans-tasks.ipynb"
     },
     {
       "path": "exams/final/practice/machine-learning/Mall_Customers.csv",
-      "original_filename": "Mall_Customers.csv",
       "original_workspace_path": "final practice/ML/Mall_Customers.csv",
       "kind": "local-practice",
       "bytes": 4286,
-      "sha256": "293887b3a8de822afa42629d01c2679006adcc8269890b19eba1ff8ab4a49075"
+      "sha256": "293887b3a8de822afa42629d01c2679006adcc8269890b19eba1ff8ab4a49075",
+      "source_filename": "Mall_Customers.csv"
     },
     {
       "path": "exams/final/practice/machine-learning/practice-task-2.ipynb",
-      "original_filename": "practice-task-2.ipynb",
       "original_workspace_path": "final practice/ML/practice-task-2.ipynb",
       "kind": "local-practice",
-      "bytes": 318696,
-      "sha256": "b82c06e51bb56a99e5d4ab25db722132c496fca9a3a3fa170193cba7bd242a8a"
+      "bytes": 6918,
+      "sha256": "8b2267a86e2cf677429e3eb9f8b05de324c847af56bda1bfb7b05f8db9b4bda8",
+      "source_filename": "practice-task-2.ipynb"
     },
     {
       "path": "exams/final/practice/machine-learning/practice-task-3.ipynb",
-      "original_filename": "practice-task-3.ipynb",
       "original_workspace_path": "final practice/ML/practice-task-3.ipynb",
       "kind": "local-practice",
-      "bytes": 138160,
-      "sha256": "95418cf971aeda454a881aac5dde4a58cb4b58093461bff321b76d6cd8aa1829"
+      "bytes": 6989,
+      "sha256": "fa74c34e482a9facbb730c3a66ac40e5eae8243a97f0fbc6a40d60df04ad2243",
+      "source_filename": "practice-task-3.ipynb"
     },
     {
       "path": "exams/final/practice/machine-learning/practice-task1.ipynb",
-      "original_filename": "practice-task1.ipynb",
       "original_workspace_path": "final practice/ML/practice-task1.ipynb",
       "kind": "local-practice",
-      "bytes": 646778,
-      "sha256": "264bdc55855b5f1fb0faf374f0ad876afa76f3db4d3776a9340163deb3a0094d"
+      "bytes": 7070,
+      "sha256": "20774d461a221d1c4670ee0233155848c07741c60942506517b574b0a48801b4",
+      "source_filename": "practice-task1.ipynb"
     },
     {
       "path": "labs/10-supervised-learning/submissions/Social_Network_Ads.csv",
-      "original_filename": "Social_Network_Ads.csv",
       "kind": "external-dataset",
       "source_url": "https://github.com/Avik-Jain/100-Days-Of-ML-Code/blob/master/datasets/Social_Network_Ads.csv",
       "source_blob_sha": "e139deabf505a3547a057088a49fc86c039b246c",
       "verification": "400 rows, columns, first five records and numeric summaries match the saved notebook; reproduced accuracy 0.88 and confusion matrix [[61,2],[10,27]].",
       "sha256": "0904954f013068b32ce10606bb26ef45da020732cdd48d0f1d61f4bcc14b3742",
-      "bytes": 10926
+      "bytes": 10926,
+      "source_filename": "Social_Network_Ads.csv"
     },
     {
       "path": "labs/03-intelligent-agents/submissions/corrected.ipynb",
-      "original_filename": "Lab_03_Student_STUDENT_ID.ipynb",
       "kind": "student-submission-corrected",
-      "source_type": "original-email-attachment",
-      "source_date": "2026-02-05",
-      "status": "Replacement notebook emailed after the instructor allowed resubmission. Original attachment bytes preserved.",
-      "sha256": "dee24423fc52bea923e09c919d351b8db4813a0fbb232a9fd08d64e8a8674fb4",
-      "bytes": 12486
+      "source_type": "recovered-personal-copy",
+      "sha256": "dd10092e88e6bf92990e7db6fa981f6c24ee2f39355d42850e076d323600503b",
+      "bytes": 7905,
+      "source_filename": "Lab_03_Student_STUDENT_ID.ipynb"
     },
     {
       "path": "labs/01-python/practice/initial-lab-backup.ipynb",
-      "original_filename": "Untitled.ipynb",
       "kind": "student-backup",
-      "source_type": "original-email-attachment",
-      "source_date": "2026-01-21",
+      "source_type": "recovered-personal-copy",
       "source_archive": "lab 1.zip",
       "source_archive_member": "lab 1/Untitled.ipynb",
-      "source_archive_sha256": "cbeec4eae35496f699c13c2fca3c2a32a149378f5c80c40ce9fce0593d331b74",
-      "sha256": "449a42850baf86244d21239b21cd513ded1cf5b1b97595bccbd678cfecf5fc25",
-      "bytes": 7783
+      "sha256": "e9758e115047ffcc2067ef2bb78b3463e00626ef04e3f78d0486af28bd1bbe8a",
+      "bytes": 5552,
+      "source_filename": "Untitled.ipynb"
     },
     {
       "path": "exams/final/past-papers/2026-05-05-paper-a.pdf",
-      "original_filename": "AI Lab Final Spring'26 5th May PaperA.pdf",
       "kind": "external-past-paper",
       "source_url": "https://github.com/FAST-NUCES-Hub/FAST-KHI-Semester-6/blob/main/Artificial%20Intelligence%20(LAB)/Past%20Papers/Finals/AI%20Lab%20Final%20Spring'26%205th%20May%20PaperA.pdf",
       "source_blob_sha": "0516297fe2617f0928c4e2b59d14bef5b9a38fc5",
       "source_repository": "FAST-NUCES-Hub/FAST-KHI-Semester-6",
       "source_note": "Community scan labeled Spring 2026, 5 May, Paper A. Original header is cropped; date and variant are from the source filename, not independently visible in the scan.",
       "pages": 3,
-      "sha256": "9b26b728dfd473e9037fe49496fc786716d069833e12cd27cd83411ea2b4b8a8",
-      "bytes": 1643064
+      "sha256": "24746ca89d0c497bd1da9776049a6d5365fd340a66687f28ce5e4b99525ac7af",
+      "bytes": 7927613,
+      "source_filename": "AI Lab Final Spring'26 5th May PaperA.pdf"
     },
     {
       "path": "exams/midterm/past-papers/2026-04-01-paper-a.pdf",
-      "original_filename": "AI Lab Mid Spring'26 1st April PaperA.pdf",
       "kind": "external-past-paper",
       "source_url": "https://github.com/FAST-NUCES-Hub/FAST-KHI-Semester-6/blob/main/Artificial%20Intelligence%20(LAB)/Past%20Papers/Mid-Terms/AI%20Lab%20Mid%20Spring'26%201st%20April%20PaperA.pdf",
       "source_blob_sha": "1c43cf49835a3e57e7128aed0fbc0b4fbcd5e01c",
       "source_repository": "FAST-NUCES-Hub/FAST-KHI-Semester-6",
       "source_note": "Printed header: Karachi, Spring 2026, 1 April, AI Lab, Paper A. Cover course code reads AI-1002 and is preserved unchanged.",
       "pages": 4,
-      "sha256": "48ea96cb910c14523956954fca1f555df88382d71bdcd5e471a09bd310afb300",
-      "bytes": 4190767
+      "sha256": "c570d062f4b06f58b6a1e50b60bf9cb5afb400ec47eb938decaa91fe44af63bc",
+      "bytes": 4204918,
+      "source_filename": "AI Lab Mid Spring'26 1st April PaperA.pdf"
     },
     {
       "path": "exams/midterm/past-papers/2026-04-01-paper-b.pdf",
-      "original_filename": "AI Lab Mid Spring'26 1st April PaperB.pdf",
       "kind": "external-past-paper",
       "source_url": "https://github.com/FAST-NUCES-Hub/FAST-KHI-Semester-6/blob/main/Artificial%20Intelligence%20(LAB)/Past%20Papers/Mid-Terms/AI%20Lab%20Mid%20Spring'26%201st%20April%20PaperB.pdf",
       "source_blob_sha": "1a869c4ebeda6aac46f303d76efedb7ee5761ffc",
       "source_repository": "FAST-NUCES-Hub/FAST-KHI-Semester-6",
       "source_note": "Printed header: Karachi, Spring 2026, 1 April, AI Lab, Paper B. Cover course code reads AI-1002 and is preserved unchanged.",
       "pages": 4,
-      "sha256": "a25e0487fd0fe8fdc1ca0741c9ac4d16848e78f15490c05a64f1ecb9a2545ff5",
-      "bytes": 331598
+      "sha256": "5aa4492d34d4faa122dfeb16207fc0b0a8d5ead22f4aca90ee8ddb59da9d05cc",
+      "bytes": 345738,
+      "source_filename": "AI Lab Mid Spring'26 1st April PaperB.pdf"
     },
     {
       "path": "exams/midterm/past-papers/2026-03-30-paper-b.pdf",
-      "original_filename": "AI Lab Mid Spring'26 30th March PaperB.pdf",
       "kind": "external-past-paper",
       "source_url": "https://github.com/FAST-NUCES-Hub/FAST-KHI-Semester-6/blob/main/Artificial%20Intelligence%20(LAB)/Past%20Papers/Mid-Terms/AI%20Lab%20Mid%20Spring'26%2030th%20March%20PaperB.pdf",
       "source_blob_sha": "2f2f027429743f574291c6ac51108ce69ef32353",
       "source_repository": "FAST-NUCES-Hub/FAST-KHI-Semester-6",
       "source_note": "Printed header: AL2002, Karachi, Spring 2026, 30 March, Lab Mid Exam B, instructor Ramsha Jat; a different instructor/section.",
       "pages": 2,
-      "sha256": "e71836f1aaa90aae949d91ce603a7d0224498121dc8a66786fc05d1df2dc249b",
-      "bytes": 592635
+      "sha256": "2dbad8b9c7ab87f44d4141adf87399b7345c57c1222e0ea1a5b3cf3eecf10d83",
+      "bytes": 2167954,
+      "source_filename": "AI Lab Mid Spring'26 30th March PaperB.pdf"
     }
-  ]
+  ],
+  "privacy_note": "Identifiers and private links are removed; document metadata and notebook outputs are cleared. Source labels may be anonymized. Hashes describe these sanitized files."
 }

@@ -13,4 +13,4 @@ Original course files and existing student work.
 
 - [Lab_03_Student_STUDENT_ID.ipynb](<submissions/submitted.ipynb>)
 
-- [Corrected submission](submissions/corrected.ipynb), recovered unchanged from the original email attachment sent on 5 February 2026 after the instructor allowed the replacement. The earlier notebook is retained separately.
+- [Corrected submission](submissions/corrected.ipynb). The earlier notebook is retained separately; both copies are sanitized for privacy.

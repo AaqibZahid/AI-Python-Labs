@@ -2,9 +2,9 @@
 
 [Course index](README.md)
 
-Original filenames are shown even when their archive paths were made consistent.
+Source labels are anonymized where filenames contained personal identifiers.
 
-| Archive file | Original filename | Type |
+| Archive file | Source label | Type |
 | --- | --- | --- |
 | [course/outline.pdf](<course/outline.pdf>) | AI Lab Sp 2026 Outline.pdf | outline |
 | [labs/01-python/materials/manual.docx](<labs/01-python/materials/manual.docx>) | Lab 01 Intro to Python.docx | instructor-material |

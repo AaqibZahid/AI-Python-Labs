@@ -12,3 +12,11 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Personal correspondence and key material
+*.eml
+*.mbox
+*.msg
+*.pem
+*.key
+secrets/
