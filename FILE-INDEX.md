@@ -54,3 +54,5 @@ Original filenames are shown even when their archive paths were made consistent.
 | [exams/final/practice/machine-learning/practice-task-3.ipynb](<exams/final/practice/machine-learning/practice-task-3.ipynb>) | practice-task-3.ipynb | local-practice |
 | [exams/final/practice/machine-learning/practice-task1.ipynb](<exams/final/practice/machine-learning/practice-task1.ipynb>) | practice-task1.ipynb | local-practice |
 | [labs/10-supervised-learning/submissions/Social_Network_Ads.csv](<labs/10-supervised-learning/submissions/Social_Network_Ads.csv>) | Social_Network_Ads.csv | external-dataset |
+| [labs/03-intelligent-agents/submissions/corrected.ipynb](<labs/03-intelligent-agents/submissions/corrected.ipynb>) | Lab_03_Student_STUDENT_ID.ipynb | student-submission-corrected |
+| [labs/01-python/practice/initial-lab-backup.ipynb](<labs/01-python/practice/initial-lab-backup.ipynb>) | Untitled.ipynb | student-backup |

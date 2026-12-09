@@ -209,7 +209,10 @@
       "original_filename": "lab-06-genetic-algo-solution.ipynb",
       "kind": "student-submission",
       "sha256": "bd3f89c914face90ae49a06188ebda95b7e774359ba0887cf6f14b1052a1e326",
-      "bytes": 19390
+      "bytes": 19390,
+      "alternate_original_filenames": [
+        "lab-06-local-search-solution.ipynb"
+      ]
     },
     {
       "path": "labs/08-adversarial-search/submissions/submitted.ipynb",
@@ -354,6 +357,28 @@
       "verification": "400 rows, columns, first five records and numeric summaries match the saved notebook; reproduced accuracy 0.88 and confusion matrix [[61,2],[10,27]].",
       "sha256": "0904954f013068b32ce10606bb26ef45da020732cdd48d0f1d61f4bcc14b3742",
       "bytes": 10926
+    },
+    {
+      "path": "labs/03-intelligent-agents/submissions/corrected.ipynb",
+      "original_filename": "Lab_03_Student_STUDENT_ID.ipynb",
+      "kind": "student-submission-corrected",
+      "source_type": "original-email-attachment",
+      "source_date": "2026-02-05",
+      "status": "Replacement notebook emailed after the instructor allowed resubmission. Original attachment bytes preserved.",
+      "sha256": "dee24423fc52bea923e09c919d351b8db4813a0fbb232a9fd08d64e8a8674fb4",
+      "bytes": 12486
+    },
+    {
+      "path": "labs/01-python/practice/initial-lab-backup.ipynb",
+      "original_filename": "Untitled.ipynb",
+      "kind": "student-backup",
+      "source_type": "original-email-attachment",
+      "source_date": "2026-01-21",
+      "source_archive": "lab 1.zip",
+      "source_archive_member": "lab 1/Untitled.ipynb",
+      "source_archive_sha256": "cbeec4eae35496f699c13c2fca3c2a32a149378f5c80c40ce9fce0593d331b74",
+      "sha256": "449a42850baf86244d21239b21cd513ded1cf5b1b97595bccbd678cfecf5fc25",
+      "bytes": 7783
     }
   ]
 }
