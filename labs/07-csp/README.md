@@ -13,5 +13,7 @@ Original course files and existing student work.
 
 - [draft.ipynb](<practice/draft.ipynb>)
 - [lab-07-demo-codes.ipynb](<practice/lab-07-demo-codes.ipynb>)
-- [lab-07-tasks.ipynb](<practice/lab-07-tasks.ipynb>)
+- [lab-07-tasks.ipynb](<practice/lab-07-tasks.ipynb>): an existing Task 01 attempt matching the seating problem in the task sheet. It does not contain Task 03 or the remaining tasks.
 - [practice-problem.ipynb](<practice/practice-problem.ipynb>)
+
+A complete student-work notebook has not been recovered. The files above remain classified as practice; they are not confirmed submissions.

@@ -18,7 +18,7 @@ To locate a particular file, refer to the [file inventory](FILE-INDEX.md). For m
 | [04](labs/04-uninformed-search/README.md) | Uninformed search | Manual / tasks, Submitted notebook |
 | [05](labs/05-informed-search/README.md) | Informed search | Manual / tasks |
 | [06](labs/06-local-search/README.md) | Local search | Manual / tasks, Submitted notebook |
-| [07](labs/07-csp/README.md) | Constraint satisfaction | Manual / tasks, Existing practice |
+| [07](labs/07-csp/README.md) | Constraint satisfaction | Manual / tasks, Task 01 attempt and practice |
 | [08](labs/08-adversarial-search/README.md) | Adversarial search | Manual / tasks, Submitted notebook, Existing practice |
 | [09](labs/09-probabilistic-models/README.md) | Bayesian networks and Markov models | Manual / tasks |
 | [10](labs/10-supervised-learning/README.md) | Supervised learning | Manual / tasks, Submitted notebook, Dataset |
@@ -36,14 +36,16 @@ To locate a particular file, refer to the [file inventory](FILE-INDEX.md). For m
 
 ## Missing material
 
+These are gaps in the recovered archive, not a list of confirmed missed submissions.
+
 Have one of these? Add it on a branch or fork, then use **Start a PR** and select your branch. Each link supplies a suggested title and description; it cannot upload files or submit the PR for you. See [Contributing](#contributing) for the steps.
 
 | Missing material | Contribute |
 | --- | --- |
 | Lab 05 submitted work | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+05+submitted+work&body=Material%3A+Lab+05+submitted+work%0ASuggested+location%3A+labs%2F05-informed-search%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
-| Lab 07 submitted work | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+07+submitted+work&body=Material%3A+Lab+07+submitted+work%0ASuggested+location%3A+labs%2F07-csp%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
-| Lab 09 submitted work | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+09+submitted+work&body=Material%3A+Lab+09+submitted+work%0ASuggested+location%3A+labs%2F09-probabilistic-models%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
-| Lab 11 submitted work | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+11+submitted+work&body=Material%3A+Lab+11+submitted+work%0ASuggested+location%3A+labs%2F11-unsupervised-learning%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Complete Lab 07 student work (Task 01 attempt is included) | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+complete+Lab+07+student+work&body=Material%3A+complete+Lab+07+student+work%0ASuggested+location%3A+labs%2F07-csp%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Lab 09 student work, if available | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+09+student+work&body=Material%3A+Lab+09+student+work%0ASuggested+location%3A+labs%2F09-probabilistic-models%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
+| Lab 11 student work, if available | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+Lab+11+student+work&body=Material%3A+Lab+11+student+work%0ASuggested+location%3A+labs%2F11-unsupervised-learning%2Fsubmissions%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
 | Anonymized marked exam submissions | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+anonymized+marked+exam+submissions&body=Material%3A+Anonymized+marked+exam+submissions%0ASuggested+location%3A+the+relevant+exams%2F+folder%2C+separate+from+question+papers+and+practice%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
 | The exact 6 May 2026 final question paper | [Start a PR](https://github.com/AaqibZahid/AI-Python-Labs/compare/main?quick_pull=1&title=Add+6+May+2026+final+question+paper&body=Material%3A+The+exact+6+May+2026+final+question+paper%0ASuggested+location%3A+exams%2Ffinal%2Fpast-papers%2F%0A%0AFiles+added%3A%0ASource+and+semester%3A%0A%0ARemove+personal+identifiers%2C+private+links+and+notebook+outputs+before+submitting.) |
 
